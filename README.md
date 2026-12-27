@@ -254,3 +254,7 @@ tests/
 hive.py                        # CLI entry point (run / specify / apply / commit-plan / commit / restore)
 hive.config.json               # per-role provider/model config
 ```
+
+## License
+
+[MIT License](LICENSE) - Copyright (c) 2026 horrible-gh.
